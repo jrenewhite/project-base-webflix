@@ -1,0 +1,4 @@
+payment_id,subscription_id,payment_status,amount,paid_at
+5001,1001,confirmed,179.00,2026-06-02 08:00:00
+5002,1002,failed,129.00,2026-06-10 09:00:00
+5003,1003,confirmed,249.00,2026-06-01 07:45:00

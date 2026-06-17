@@ -1,0 +1,4 @@
+subscription_id,user_id,plan_id,subscription_status,started_at,cancelled_at
+1001,1,2,active,2026-05-02,
+1002,2,1,active,2026-05-10,
+1003,3,3,cancelled,2026-05-16,2026-06-12
